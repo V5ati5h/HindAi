@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+sentencepiece
+faiss-cpu
+python-dotenv
+llama-cpp-python
+openai-whisper
+gTTS
+pyttsx3
+python-multipart
+aiofiles
+numpy
+pydantic
+huggingface_hub

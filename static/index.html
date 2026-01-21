@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindi AI agent</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="glass-container">
+        <header>
+            <h1>नमस्ते! मैं आपका हिंदी एआई मित्र हूँ।</h1>
+            <p>कुछ भी पूछें या बात करें।</p>
+        </header>
+
+        <div class="chat-window" id="chat-window">
+            <!-- Messages will appear here -->
+            <div class="message bot">
+                <div class="avatar">🤖</div>
+                <div class="text">नमस्ते! मैं आपकी कैसे मदद कर सकता हूँ?</div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <button id="mic-btn" class="icon-btn" title="बोलकर पूछें"><span class="material-icons">mic</span></button>
+            <input type="text" id="user-input" placeholder="यहाँ लिखें..." autocomplete="off">
+            <button id="send-btn" class="icon-btn primary" title="भेजें"><span class="material-icons">send</span></button>
+        </div>
+        <div id="status" class="status-text hidden">सुन रहा हूँ...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
